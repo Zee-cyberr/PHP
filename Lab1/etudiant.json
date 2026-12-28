@@ -1,0 +1,28 @@
+[
+  { "code": "C01",
+    "nom": "RASMUS",
+    "prenom": "Lerdorf",
+    "sexe": "M",
+    "langues": "Français,Espagnol",
+    "sepecialite": "Informatique",
+    "note": 17
+  },
+  {
+    "code": "C02",
+    "nom": "ALAMI",
+    "prenom": "Lilia",
+    "sexe": "F",
+    "langues": "Français,Anglais,Espagnol",
+    "specialite": "Logistique",
+    "note": 18
+  },
+  {
+    "code": "C03",
+    "nom": "OUAHABI",
+    "prenom": "Sara",
+    "sexe": "F",
+    "langues": "Français,Anglais",
+    "sepecialite": "Logistique",
+    "note": 14
+  }
+]
