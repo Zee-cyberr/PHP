@@ -1,0 +1,4 @@
+C01#SLIMANI#Lina#F#Anglais,Espagnol#Informatique#17
+C03#SBAAI#Hakim#M#Arabe,Français,Anglais#Télécommunication#12
+C04#OUAHABI#Sara#F#Arabe,Français,Espagnol#Management#15
+C666#OUAHIDI#Leila#F#Arabe,Français,Anglais#Management#14
